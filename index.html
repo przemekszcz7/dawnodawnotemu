@@ -75,6 +75,7 @@
     .scroll-reveal {
       opacity: 0;
       transform: translateY(15px);
+      will-change: opacity, transform;
       transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
     }
     .scroll-reveal.active {
@@ -163,12 +164,15 @@
       top: 0;
       left: 0;
       width: 100%;
-      background: rgba(28, 21, 9, 0.96);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
+      background-color: rgba(28, 21, 9, 0.96);
       border-bottom: 1px solid rgba(200, 130, 10, 0.2);
       z-index: 900;
-      transition: background 0.3s, box-shadow 0.3s;
+      transition: background-color 0.3s, box-shadow 0.3s;
+    }
+
+    .navbar.scrolled {
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+      background-color: rgba(28, 21, 9, 0.98);
     }
 
     .nav-container {
@@ -759,6 +763,7 @@
       display: block;
       border-radius: 0;
       filter: sepia(0.15) contrast(1.05) brightness(0.95);
+      will-change: filter, transform;
       transition: filter 0.3s, transform 0.3s, outline 0.3s;
     }
 
@@ -1579,15 +1584,18 @@
       
       // Navbar scroll background change
       const navbar = document.querySelector(".navbar");
+      let navbarScrolled = false;
       window.addEventListener("scroll", () => {
-        if (window.scrollY > 50) {
-          navbar.style.boxShadow = "0 8px 30px rgba(0, 0, 0, 0.3)";
-          navbar.style.background = "rgba(28, 21, 9, 0.98)";
-        } else {
-          navbar.style.boxShadow = "none";
-          navbar.style.background = "rgba(28, 21, 9, 0.96)";
+        const isScrolled = window.scrollY > 50;
+        if (isScrolled !== navbarScrolled) {
+          navbarScrolled = isScrolled;
+          if (navbarScrolled) {
+            navbar.classList.add("scrolled");
+          } else {
+            navbar.classList.remove("scrolled");
+          }
         }
-      });
+      }, { passive: true });
 
       // Mobile Menu Trigger
       const navToggle = document.getElementById("navToggle");
