@@ -1,0 +1,6 @@
+{
+  "name": "Oberża Dawno, Dawno Temu",
+  "description": "Strona internetowa klimatycznej polskiej oberży w Konstantynowie Łódzkim, znanej z Kuchennych Rewolucji Magdy Gessler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

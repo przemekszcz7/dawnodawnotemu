@@ -1,0 +1,1737 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>Oberża Dawno, Dawno Temu – Konstantynów Łódzki · Po Kuchennych Rewolucjach</title>
+  <meta name="description" content="Smaczne i przytulne miejsce na kulinarnej mapie Konstantynowa Łódzkiego. Po Kuchennych Rewolucjach Magdy Gessler. ul. Żeromskiego 14. Tel: 664 751 870">
+  <link rel="icon" href="https://i.ibb.co/tw3c77Yj/576942624-1334614858459169-5544368800925228890-n.jpg">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Facebook icon only -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    /* CSS Variables */
+    :root {
+      --dark: #1C1509;
+      --surface: #251C0A;
+      --card: #2E2210;
+      --parchment: #F5EDD8;
+      --cream: #FBF5E6;
+      --amber: #C8820A;
+      --amber-light: #E8A830;
+      --amber-pale: #F0C86A;
+      --ink: #2A1A06;
+      --ink-2: #6B4E20;
+      --muted: #A0845A;
+      --border-l: #DDD0B0;
+      --border-d: rgba(200, 130, 10, 0.2);
+      --white: #F5EDD8;
+    }
+
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--dark);
+    }
+
+    body {
+      background-color: var(--dark);
+      color: var(--white);
+      font-family: 'EB Garamond', serif;
+      font-weight: 400;
+      font-size: 1.05rem;
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Layout Utilities */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    section {
+      padding: 100px 0;
+      position: relative;
+    }
+
+    /* Scroll Reveal System */
+    .scroll-reveal {
+      opacity: 0;
+      transform: translateY(15px);
+      transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+    .scroll-reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Headers & Labels */
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+      font-size: clamp(3.5rem, 9vw, 7.5rem);
+      line-height: 0.95;
+      letter-spacing: -0.01em;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 4.5vw, 3.5rem);
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+
+    .section-label {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    /* Reusable Ornamental Divider */
+    .ornament {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      color: var(--amber);
+      font-size: 0.9rem;
+      letter-spacing: 0.3em;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 24px auto;
+    }
+    .ornament::before,
+    .ornament::after {
+      content: '';
+      display: inline-block;
+      width: 60px;
+      height: 1px;
+      background: rgba(200, 130, 10, 0.35);
+      vertical-align: middle;
+    }
+    .ornament::before {
+      margin-right: 12px;
+    }
+    .ornament::after {
+      margin-left: 12px;
+    }
+
+    .ornament-left {
+      justify-content: flex-start;
+      margin: 12px 0;
+    }
+    .ornament-left::before {
+      display: none;
+    }
+    .ornament-left::after {
+      margin-left: 12px;
+    }
+
+    /* Buttons & Links */
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* STICKY NAVIGATION */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(28, 21, 9, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(200, 130, 10, 0.2);
+      z-index: 900;
+      transition: background 0.3s, box-shadow 0.3s;
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-left {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .nav-brand-oberza {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      color: var(--white);
+      font-size: 0.9rem;
+      letter-spacing: 0.20em;
+      line-height: 1.2;
+    }
+
+    .nav-brand-name {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 400;
+      color: var(--amber);
+      font-size: 1rem;
+      line-height: 1.1;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: 0.8rem;
+      color: var(--muted);
+      letter-spacing: 0.12em;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--white);
+    }
+
+    .nav-right-phone {
+      margin-left: auto;
+      margin-right: 0;
+    }
+
+    .phone-link {
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      color: var(--amber);
+      font-size: 0.875rem;
+      letter-spacing: 0.05em;
+      transition: color 0.2s;
+    }
+
+    .phone-link:hover {
+      color: var(--white);
+    }
+
+    /* Hamburger Button */
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 5px;
+      padding: 6px;
+    }
+
+    .nav-toggle .bar {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background-color: var(--white);
+      transition: 0.3s;
+    }
+
+    /* Full-screen Mobile Overlay */
+    .nav-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: var(--dark);
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .nav-overlay.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .overlay-close {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      font-size: 3rem;
+      background: transparent;
+      border: none;
+      color: var(--white);
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .overlay-links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .overlay-links a {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: 1.5rem;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+
+    .overlay-links a:hover {
+      color: var(--white);
+    }
+
+    .overlay-links a.overlay-phone {
+      font-weight: 600;
+      color: var(--amber);
+      margin-top: 16px;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      min-height: 100vh;
+      width: 100%;
+      background-image: url('https://i.ibb.co/why2nWYN/691537857-1482318020355518-418176726697258784-n.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: flex-end;
+      padding-top: 100px;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(28,21,9,0.50) 0%, rgba(28,21,9,0.72) 55%, rgba(28,21,9,0.96) 100%);
+      z-index: 1;
+    }
+
+    .hero-container {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      padding: 0 max(40px, 6vw) max(72px, 10vh);
+    }
+
+    .hero-label {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      color: var(--amber);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+    }
+
+    .hero-divider-line {
+      width: 60px;
+      height: 1px;
+      background: rgba(200,130,10,0.5);
+      border: none;
+      margin: 16px 0;
+    }
+
+    .hero-title span {
+      font-style: italic;
+      color: var(--amber-light);
+    }
+
+    .hero-tagline {
+      font-family: 'EB Garamond', serif;
+      font-weight: 400;
+      font-style: italic;
+      color: rgba(245,237,216,0.75);
+      font-size: 1.2rem;
+      max-width: 650px;
+      margin-bottom: 6px;
+    }
+
+    .hero-subtagline {
+      font-family: 'EB Garamond', serif;
+      font-weight: 400;
+      font-style: italic;
+      color: var(--amber);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+
+    .hero-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .hero-link-menu {
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      color: var(--amber);
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      transition: color 0.2s;
+    }
+
+    .hero-link-menu:hover {
+      color: var(--white);
+    }
+
+    .hero-link-call {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      color: rgba(245,237,216,0.4);
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      transition: color 0.2s;
+    }
+
+    .hero-link-call:hover {
+      color: rgba(245,237,216,0.75);
+    }
+
+    .hero-vertical-text {
+      position: absolute;
+      top: 120px;
+      right: 40px;
+      z-index: 2;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      color: rgba(200,130,10,0.2);
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+    }
+
+    /* ABOUT SECTION (O OBERŻY) */
+    .section-about {
+      background-color: var(--parchment);
+      border-bottom: 1px solid var(--border-l);
+      color: var(--ink);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 55fr 45fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .about-lead {
+      font-family: 'EB Garamond', serif;
+      font-size: 1.15rem;
+      line-height: 1.78;
+      color: var(--ink-2);
+      margin-bottom: 16px;
+    }
+
+    .about-text {
+      font-family: 'EB Garamond', serif;
+      font-size: 1.05rem;
+      line-height: 1.78;
+      color: var(--ink-2);
+      margin-bottom: 40px;
+    }
+
+    .feature-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--border-l);
+      padding: 16px 0;
+      gap: 16px;
+    }
+
+    .feature-left {
+      font-family: 'EB Garamond', serif;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .feature-right {
+      font-family: 'EB Garamond', serif;
+      font-style: italic;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .about-img-container {
+      position: relative;
+    }
+
+    .about-img {
+      width: 100%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      border: 3px solid var(--border-l);
+      display: block;
+    }
+
+    .about-img-bar {
+      height: 2px;
+      background-color: var(--amber);
+      width: 100%;
+      margin-top: 0px;
+    }
+
+    /* GESSLER CALLOUT */
+    .section-gessler {
+      background-color: var(--dark);
+      background-image: repeating-linear-gradient(0deg, rgba(200,130,10,0.015) 0px, rgba(200,130,10,0.015) 1px, transparent 1px, transparent 40px);
+      overflow: hidden;
+    }
+
+    .gessler-container {
+      max-width: 720px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+    }
+
+    .gessler-quote {
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+      color: rgba(200,130,10,0.12);
+      font-size: 10rem;
+      line-height: 0.8;
+      position: absolute;
+      top: -30px;
+      left: 50%;
+      transform: translateX(-50%);
+      user-select: none;
+      z-index: 0;
+    }
+
+    .gessler-inner {
+      position: relative;
+      z-index: 2;
+    }
+
+    .gessler-title {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      letter-spacing: -0.01em;
+      margin-bottom: 12px;
+    }
+
+    .gessler-body {
+      font-family: 'EB Garamond', serif;
+      font-style: italic;
+      color: rgba(245,237,216,0.65);
+      font-size: 1.15rem;
+      line-height: 1.78;
+      margin-bottom: 40px;
+    }
+
+    .gessler-images {
+      display: flex;
+      justify-content: space-between;
+      gap: 4%;
+      margin-top: 40px;
+    }
+
+    .gessler-img-wrap {
+      width: 48%;
+    }
+
+    .gessler-img {
+      width: 100%;
+      aspect-ratio: 3/2;
+      object-fit: cover;
+      border-bottom: 2px solid var(--amber);
+      display: block;
+    }
+
+    /* MENU SECTION */
+    .section-menu {
+      background-color: var(--parchment);
+      color: var(--ink);
+    }
+
+    .menu-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    /* Sub-section A: Magda Gessler Inset */
+    .menu-gessler-inset {
+      background-color: var(--surface);
+      border: 2px solid rgba(200,130,10,0.3);
+      padding: 48px;
+      margin-bottom: 64px;
+      color: var(--white);
+    }
+
+    .menu-inset-label {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--amber);
+      text-align: center;
+      margin-bottom: 4px;
+    }
+
+    .menu-inset-title {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: var(--amber-light);
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    .menu-deser-header {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: var(--amber-light);
+      margin-top: 36px;
+      margin-bottom: 8px;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 20px 0;
+      gap: 16px;
+    }
+
+    .menu-item-dark {
+      border-bottom: 1px solid rgba(200,130,10,0.15);
+    }
+
+    .menu-item-dark:last-of-type {
+      border-bottom: none;
+    }
+
+    .menu-item-left {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .menu-item-name {
+      font-family: 'EB Garamond', serif;
+      font-weight: 500;
+      font-size: 1.15rem;
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+
+    .menu-item-desc {
+      font-family: 'EB Garamond', serif;
+      font-style: italic;
+      font-size: 0.95rem;
+      opacity: 0.55;
+    }
+
+    .menu-item-price {
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      color: var(--amber);
+      font-size: 1.1rem;
+      white-space: nowrap;
+    }
+
+    /* Sub-section B: Main Menu Inset */
+    .menu-main-panel {
+      background-color: var(--cream);
+      border: 1px solid var(--border-l);
+      padding: 48px;
+    }
+
+    .menu-category-block {
+      margin-bottom: 48px;
+    }
+
+    .menu-category-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .menu-category-title {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: var(--amber);
+      border-bottom: 1px solid var(--border-l);
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+    }
+
+    .menu-item-light {
+      border-bottom: 1px solid var(--border-l);
+    }
+
+    .menu-item-light:last-child {
+      border-bottom: none;
+    }
+
+    .menu-item-name-light {
+      color: var(--ink);
+    }
+
+    .menu-item-desc-light {
+      color: var(--muted);
+    }
+
+    .menu-item-desc-val {
+      font-family: 'EB Garamond', serif;
+      font-style: italic;
+      color: var(--ink-2);
+      font-size: 1.05rem;
+    }
+
+    .menu-main-notice {
+      font-size: 0.95rem;
+      font-style: italic;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 36px;
+    }
+
+    /* GALERIA (Gallery) */
+    .section-gallery {
+      background-color: var(--dark);
+    }
+
+    .gallery-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .gallery-masonry {
+      column-count: 3;
+      column-gap: 10px;
+    }
+
+    .gallery-item {
+      margin-bottom: 10px;
+      break-inside: avoid;
+      position: relative;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .gallery-img {
+      width: 100%;
+      display: block;
+      border-radius: 0;
+      filter: sepia(0.15) contrast(1.05) brightness(0.95);
+      transition: filter 0.3s, transform 0.3s, outline 0.3s;
+    }
+
+    .gallery-item:hover .gallery-img {
+      filter: sepia(0) contrast(1.1) brightness(1.0);
+      transform: scale(1.01);
+      outline: 2px solid var(--amber);
+      outline-offset: -2px;
+    }
+
+    /* LIGHTBOX SYSTEM */
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 2000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(14, 10, 3, 0.97);
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .lightbox.active {
+      display: flex;
+      opacity: 1;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 24px;
+      right: 32px;
+      color: var(--amber);
+      font-size: 2.5rem;
+      font-weight: 300;
+      cursor: pointer;
+      transition: color 0.2s;
+      z-index: 2020;
+    }
+
+    .lightbox-close:hover {
+      color: var(--white);
+    }
+
+    .lightbox-content {
+      max-width: 92vw;
+      max-height: 90vh;
+      object-fit: contain;
+      border: 1px solid rgba(200, 130, 10, 0.4);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+      user-select: none;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      color: var(--amber);
+      font-family: 'Cinzel', serif;
+      font-size: 3rem;
+      cursor: pointer;
+      padding: 16px;
+      transition: color 0.2s, transform 0.2s;
+      z-index: 2010;
+      user-select: none;
+    }
+
+    .lightbox-prev:hover,
+    .lightbox-next:hover {
+      color: var(--white);
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    .lightbox-prev {
+      left: 24px;
+    }
+
+    .lightbox-next {
+      right: 24px;
+    }
+
+    /* GODZINY (Hours) SECTION */
+    .section-hours {
+      background-color: var(--parchment);
+      border-top: 1px solid var(--border-l);
+      border-bottom: 1px solid var(--border-l);
+      color: var(--ink);
+    }
+
+    .hours-header {
+      margin-bottom: 40px;
+    }
+
+    .hours-container {
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .hours-card {
+      background-color: var(--cream);
+      border: 1px solid var(--border-l);
+      border-radius: 2px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      margin-bottom: 24px;
+    }
+
+    .hours-card-header {
+      background-color: var(--ink);
+      padding: 16px 28px;
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      color: var(--amber);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 28px;
+      border-bottom: 1px solid var(--border-l);
+      transition: border-left 0.3s;
+    }
+
+    .hours-row:last-child {
+      border-bottom: none;
+    }
+
+    .hours-day {
+      font-family: 'EB Garamond', serif;
+      font-weight: 500;
+      font-size: 1.1rem;
+      color: var(--ink);
+    }
+
+    .hours-time {
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      color: var(--amber);
+      font-size: 0.95rem;
+    }
+
+    .hours-time-weekend {
+      color: var(--ink-2);
+    }
+
+    /* Active Highlight state managed by JS */
+    .hours-active {
+      background-color: #F0E6CC;
+      border-left: 4px solid var(--amber);
+    }
+
+    .hours-notice {
+      font-family: 'EB Garamond', serif;
+      font-style: italic;
+      color: var(--muted);
+      text-align: center;
+      font-size: 1rem;
+    }
+
+    /* CONTACT SECTION & MAP */
+    .section-contact {
+      background-color: var(--dark);
+    }
+
+    .contact-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .contact-row {
+      border-bottom: 1px solid rgba(200, 130, 10, 0.15);
+      padding: 20px 0;
+    }
+
+    .contact-row:last-of-type {
+      border-bottom: none;
+    }
+
+    .contact-label {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 8px;
+    }
+
+    .contact-address {
+      font-family: 'EB Garamond', serif;
+      font-weight: 500;
+      font-size: 1.15rem;
+      color: var(--white);
+      line-height: 1.5;
+    }
+
+    .contact-phone-num {
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      font-size: 1.25rem;
+      color: var(--amber-light);
+      letter-spacing: 0.05em;
+      transition: color 0.2s;
+    }
+
+    .contact-phone-num:hover {
+      color: var(--white);
+    }
+
+    .contact-fb-link {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: 1.05rem;
+      color: var(--amber);
+      letter-spacing: 0.05em;
+      transition: color 0.2s;
+    }
+
+    .contact-fb-link:hover {
+      color: var(--white);
+    }
+
+    .contact-booking-notice {
+      font-family: 'EB Garamond', serif;
+      font-style: italic;
+      color: rgba(245,237,216,0.4);
+      font-size: 0.9rem;
+      margin-top: 20px;
+    }
+
+    .contact-map-frame {
+      border: 2px solid rgba(200,130,10,0.35);
+      height: 360px;
+      width: 100%;
+    }
+
+    .contact-map-frame iframe {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* FOOTER */
+    .footer {
+      background-color: #0E0A03;
+      border-top: 2px solid rgba(200, 130, 10, 0.3);
+      padding: 36px 0;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-brand-l {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: 0.9rem;
+      letter-spacing: 0.2em;
+      color: var(--white);
+    }
+
+    .footer-diamond {
+      color: var(--amber);
+      font-size: 0.9rem;
+    }
+
+    .footer-brand-r {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1rem;
+      color: var(--amber);
+    }
+
+    .footer-line {
+      border: none;
+      border-top: 1px solid rgba(200, 130, 10, 0.12);
+      margin: 16px 0;
+      width: 100%;
+    }
+
+    .footer-bottom-text {
+      text-align: center;
+      font-family: 'EB Garamond', serif;
+      font-size: 0.85rem;
+      color: rgba(245, 237, 216, 0.25);
+      letter-spacing: 0.05em;
+    }
+
+    /* RESPONSIVE STYLING (Mobile-First / Desktop-First overrides) */
+    @media (max-width: 900px) {
+      /* Navigation */
+      .nav-links, .nav-right-phone {
+        display: none;
+      }
+      .nav-toggle {
+        display: flex;
+      }
+      
+      /* Gallery columns */
+      .gallery-masonry {
+        column-count: 2;
+      }
+    }
+
+    @media (max-width: 768px) {
+      /* Section sizing */
+      section {
+        padding: 80px 0;
+      }
+
+      /* Hero adaptations */
+      .hero-vertical-text {
+        display: none;
+      }
+      .hero-links {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      /* About columns grid stack */
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .about-img-container {
+        margin-top: 16px;
+      }
+
+      /* Gessler callout images grid stack */
+      .gessler-images {
+        flex-direction: column;
+        gap: 20px;
+      }
+      .gessler-img-wrap {
+        width: 100%;
+      }
+
+      /* Menu structure collapse */
+      .menu-gessler-inset {
+        padding: 24px;
+      }
+      .menu-main-panel {
+        padding: 24px;
+      }
+      .menu-item {
+        flex-direction: column;
+        gap: 6px;
+      }
+      .menu-item-price {
+        align-self: flex-start;
+      }
+
+      /* Contact stack */
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .contact-map-frame {
+        height: 300px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      /* Gallery layout adjustment */
+      .gallery-masonry {
+        column-count: 1;
+      }
+
+      /* Footer layout adjustments */
+      .footer-top {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-left">
+        <span class="nav-brand-oberza">OBERŻA</span>
+        <span class="nav-brand-name">Dawno, Dawno Temu</span>
+      </a>
+      
+      <div class="nav-links">
+        <a href="#o-nas">O Nas</a>
+        <a href="#menu">Menu</a>
+        <a href="#godziny">Godziny</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+
+      <div class="nav-right-phone">
+        <a href="tel:664751870" class="phone-link">664 751 870</a>
+      </div>
+
+      <button class="nav-toggle" aria-label="Menu" id="navToggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Overlay -->
+  <div class="nav-overlay" id="navOverlay">
+    <button class="overlay-close" id="overlayClose">&times;</button>
+    <div class="overlay-links">
+      <a href="#o-nas">O Nas</a>
+      <a href="#menu">Menu</a>
+      <a href="#godziny">Godziny</a>
+      <a href="#kontakt">Kontakt</a>
+      <a href="tel:664751870" class="overlay-phone">664 751 870</a>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-container">
+      <p class="hero-label">Konstantynów Łódzki · ul. Żeromskiego 14</p>
+      <hr class="hero-divider-line">
+      <h1 class="hero-title">
+        Dawno,<br>
+        <span>Dawno Temu.</span>
+      </h1>
+      <div class="hero-diamond-divider"></div>
+      <p class="hero-tagline">Smaczne i przytulne miejsce na kulinarnej mapie Konstantynowa Łódzkiego.</p>
+      <p class="hero-subtagline">Po Kuchennych Rewolucjach Magdy Gessler.</p>
+      <div class="hero-links">
+        <a href="#menu" class="hero-link-menu">→ Zobacz menu</a>
+        <a href="tel:664751870" class="hero-link-call">→ Zadzwoń</a>
+      </div>
+    </div>
+    <div class="hero-vertical-text">KUCHENNE REWOLUCJE · MAGDA GESSLER</div>
+  </div>
+
+  <!-- ABOUT SECTION (O OBERŻY) -->
+  <section id="o-nas" class="section-about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="section-label">O OBERŻY</span>
+          <div class="ornament ornament-left">◆</div>
+          <h2 class="section-title">Miejsce z historią i smakiem.</h2>
+          
+          <p class="about-lead">Oberża Dawno, Dawno Temu to wyjątkowe miejsce w sercu Konstantynowa Łódzkiego. Przytulna atmosfera, tradycyjna kuchnia polska i ciepłe przyjęcie czekają na każdego gościa.</p>
+          <p class="about-text">Nasza kuchnia przeszła metamorfozę dzięki Kuchennym Rewolucjom Magdy Gessler — i od tamtej pory serwujemy dania, które łączą tradycję z mistrzowskim wykonaniem.</p>
+          
+          <div class="about-features">
+            <div class="feature-row">
+              <span class="feature-left">Tradycyjna kuchnia</span>
+              <span class="feature-right">przepisy z polskich kuchni domowych</span>
+            </div>
+            <div class="feature-row">
+              <span class="feature-left">Po Kuchennych Rewolucjach</span>
+              <span class="feature-right">metamorfoza z Magdą Gessler</span>
+            </div>
+            <div class="feature-row">
+              <span class="feature-left">Przytulna atmosfera</span>
+              <span class="feature-right">miejsce dla całej rodziny</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-img-container">
+          <img src="https://i.ibb.co/7dDqbBM2/5caf405278d4a-o-medium-3750826303.jpg" alt="Wnętrze karczmy" class="about-img" referrerpolicy="no-referrer" loading="lazy">
+          <div class="about-img-bar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GESSLER CALLOUT SECTION -->
+  <section class="section-gessler">
+    <div class="container">
+      <div class="gessler-container">
+        <div class="gessler-quote">“</div>
+        <div class="gessler-inner">
+          <span class="section-label">KUCHENNE REWOLUCJE</span>
+          <div class="ornament">◆</div>
+          <h2 class="gessler-title">Magda Gessler tchnęła w nas nowe życie.</h2>
+          <p class="gessler-body">Po wizytach w programie Kuchenne Rewolucje nasza kuchnia, wystrój i duch miejsca przeszły prawdziwą metamorfozę. Dziś zapraszamy Cię do owoców tej przemiany.</p>
+        </div>
+      </div>
+      <div class="gessler-images">
+        <div class="gessler-img-wrap">
+          <img src="https://i.ibb.co/bMBWMnf7/628178375-1410206577566663-4753192578732228122-n.jpg" alt="Wizyta Magdy Gessler" class="gessler-img" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+        <div class="gessler-img-wrap">
+          <img src="https://i.ibb.co/tpHwNz03/635139979-1417625503491437-5509894399915159739-n.jpg" alt="Dania z rewolucji" class="gessler-img" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section id="menu" class="section-menu">
+    <div class="container">
+      <div class="menu-header">
+        <span class="section-label">MENU</span>
+        <div class="ornament">◆</div>
+        <h2 class="section-title" style="text-align: center;">Nasze dania</h2>
+      </div>
+
+      <!-- SUB-SECTION A — Menu Pani Magdy Gessler -->
+      <div class="menu-gessler-inset">
+        <p class="menu-inset-label">SPECJALNOŚĆ DOMU</p>
+        <div class="ornament">◆</div>
+        <h3 class="menu-inset-title">Menu Pani Magdy Gessler</h3>
+        
+        <div class="menu-gessler-items">
+          <div class="menu-item menu-item-dark">
+            <div class="menu-item-left">
+              <span class="menu-item-name">Zupa grzybowa z puree ziemniaczanym</span>
+              <span class="menu-item-desc">na śmietance i masełku z nutą czosnku</span>
+            </div>
+            <span class="menu-item-price">25 zł</span>
+          </div>
+
+          <div class="menu-item menu-item-dark">
+            <div class="menu-item-left">
+              <span class="menu-item-name">Polędwiczki w sosie borowikowym z rozmarynem</span>
+              <span class="menu-item-desc">podawane ze złocistymi kopytkami z dyni i buraczkami zasmażanymi</span>
+            </div>
+            <span class="menu-item-price">55 zł</span>
+          </div>
+
+          <h4 class="menu-deser-header">Deser</h4>
+          
+          <div class="menu-item menu-item-dark">
+            <div class="menu-item-left">
+              <span class="menu-item-name">Sernik z rosą</span>
+              <span class="menu-item-desc">podawany z owocami i bitą śmietaną</span>
+            </div>
+            <span class="menu-item-price">20 zł</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUB-SECTION B — Menu główne -->
+      <div class="menu-main-panel">
+        
+        <!-- Zestaw Dnia -->
+        <div class="menu-category-block">
+          <h3 class="menu-category-title"><span class="ornament-mini">◆</span> Zestaw dnia</h3>
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-desc-val">zapytaj obsługę</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zupy -->
+        <div class="menu-category-block">
+          <h3 class="menu-category-title"><span class="ornament-mini">◆</span> Zupy</h3>
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-name menu-item-name-light">Domowy rosół z makaronem</span>
+            </div>
+            <span class="menu-item-price">18 zł</span>
+          </div>
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-name menu-item-name-light">Kapuśniak z prażokami</span>
+            </div>
+            <span class="menu-item-price">23 zł</span>
+          </div>
+        </div>
+
+        <!-- Dania Główne -->
+        <div class="menu-category-block">
+          <h3 class="menu-category-title"><span class="ornament-mini">◆</span> Dania główne</h3>
+          
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-name menu-item-name-light">Bitki wołowe</span>
+              <span class="menu-item-desc menu-item-desc-light">kluski śląskie, buraczki zasmażane</span>
+            </div>
+            <span class="menu-item-price">45 zł</span>
+          </div>
+
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-name menu-item-name-light">Placki ziemniaczane z grzybami</span>
+              <span class="menu-item-desc menu-item-desc-light">ze słodką śmietanką</span>
+            </div>
+            <span class="menu-item-price">35 zł</span>
+          </div>
+
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-name menu-item-name-light">Schabowy z kostką smażony na smalcu</span>
+              <span class="menu-item-desc menu-item-desc-light">ziemniaczki, kapusta zasmażana</span>
+            </div>
+            <span class="menu-item-price">35 zł</span>
+          </div>
+
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-name menu-item-name-light">Kotlet schabowy</span>
+              <span class="menu-item-desc menu-item-desc-light">z ziemniakami, surówki</span>
+            </div>
+            <span class="menu-item-price">30 zł</span>
+          </div>
+
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-name menu-item-name-light">De volaille z masłem</span>
+              <span class="menu-item-desc menu-item-desc-light">ziemniaki/frytki, surówka</span>
+            </div>
+            <span class="menu-item-price">35 zł</span>
+          </div>
+
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-name menu-item-name-light">Żeberka wolnogotowane i zapiekane</span>
+              <span class="menu-item-desc menu-item-desc-light">pieczone ćwiartki z ziemniaków, kapusta zasmażana</span>
+            </div>
+            <span class="menu-item-price">45 zł</span>
+          </div>
+
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-name menu-item-name-light">Pierogi z nadzieniem z kaczki</span>
+              <span class="menu-item-desc menu-item-desc-light">7 sztuk</span>
+            </div>
+            <span class="menu-item-price">35 zł</span>
+          </div>
+
+          <div class="menu-item menu-item-light">
+            <div class="menu-item-left">
+              <span class="menu-item-name menu-item-name-light">Golonka pieczona</span>
+              <span class="menu-item-desc menu-item-desc-light">ziemniaki pieczone/puree, kapusta zasmażana</span>
+            </div>
+            <span class="menu-item-price">50 zł</span>
+          </div>
+        </div>
+
+        <p class="menu-main-notice">Menu może ulegać zmianom sezonowym. Zapraszamy do pytania o danie dnia.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA (Gallery) SECTION -->
+  <section id="galeria" class="section-gallery">
+    <div class="container">
+      <div class="gallery-header">
+        <span class="section-label">GALERIA</span>
+        <div class="ornament">◆</div>
+        <h2 class="section-title" style="text-align: center;">Wnętrze i atmosfera</h2>
+      </div>
+
+      <div class="gallery-masonry animate-gallery">
+        <div class="gallery-item">
+          <img src="https://i.ibb.co/pvsZsWXY/691620552-1482328857021101-2565112878867324466-n.jpg" alt="Zdjęcie z wnętrza 1" class="gallery-img" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://i.ibb.co/N6K6YthZ/694925659-1482328897021097-1383320970709569468-n.jpg" alt="Zdjęcie z wnętrza 2" class="gallery-img" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://i.ibb.co/JwnstgPF/695957846-1483591076894879-269099279985889433-n.jpg" alt="Zdjęcie z wnętrza 3" class="gallery-img" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://i.ibb.co/spsY9spw/699761415-1489330659654254-1764017283736683317-n.jpg" alt="Zdjęcie z wnętrza 4" class="gallery-img" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://i.ibb.co/v4Ljrp5X/702010538-1489776262943027-6741092995408392984-n.jpg" alt="Zdjęcie z wnętrza 5" class="gallery-img" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://i.ibb.co/VWTrpzMd/701019408-1489776316276355-5120103139985940593-n.jpg" alt="Zdjęcie z wnętrza 6" class="gallery-img" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://i.ibb.co/mCQL89F2/704715056-1495766982343955-5634311744433618403-n.jpg" alt="Zdjęcie z wnętrza 7" class="gallery-img" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="https://i.ibb.co/wFkpRWw3/704689965-1495767099010610-8137901090906601289-n.jpg" alt="Zdjęcie z wnętrza 8" class="gallery-img" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX CONTAINER -->
+  <div id="lightbox" class="lightbox">
+    <span class="lightbox-close" id="lightboxClose">&times;</span>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Poprzedni">•</button>
+    <img src="" alt="Podgląd zdjęcia" class="lightbox-content" id="lightboxImg" referrerpolicy="no-referrer">
+    <button class="lightbox-next" id="lightboxNext" aria-label="Następny">•</button>
+  </div>
+
+  <!-- GODZINY (Hours) SECTION -->
+  <section id="godziny" class="section-hours">
+    <div class="container">
+      <div class="hours-header">
+        <span class="section-label" style="text-align: left;">GODZINY OTWARCIA</span>
+        <div class="ornament ornament-left">◆</div>
+        <h2 class="section-title">Kiedy jesteśmy</h2>
+      </div>
+
+      <div class="hours-container">
+        <div class="hours-card">
+          <div class="hours-card-header">Godziny otwarcia</div>
+          
+          <div class="hours-row" data-day="1">
+            <span class="hours-day">Poniedziałek</span>
+            <span class="hours-time">13:00 – 19:00</span>
+          </div>
+          <div class="hours-row" data-day="2">
+            <span class="hours-day">Wtorek</span>
+            <span class="hours-time">13:00 – 19:00</span>
+          </div>
+          <div class="hours-row" data-day="3">
+            <span class="hours-day">Środa</span>
+            <span class="hours-time">13:00 – 19:00</span>
+          </div>
+          <div class="hours-row" data-day="4">
+            <span class="hours-day">Czwartek</span>
+            <span class="hours-time">13:00 – 19:00</span>
+          </div>
+          <div class="hours-row" data-day="5">
+            <span class="hours-day">Piątek</span>
+            <span class="hours-time hours-time-weekend">13:00 – 20:00</span>
+          </div>
+          <div class="hours-row" data-day="6">
+            <span class="hours-day">Sobota</span>
+            <span class="hours-time hours-time-weekend">13:00 – 20:00</span>
+          </div>
+          <div class="hours-row" data-day="0">
+            <span class="hours-day">Niedziela</span>
+            <span class="hours-time hours-time-weekend">13:00 – 20:00</span>
+          </div>
+        </div>
+
+        <p class="hours-notice">Zapraszamy serdecznie — drzwi zawsze otwarte.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT I DOJAZD SECTION -->
+  <section id="kontakt" class="section-contact">
+    <div class="container">
+      <div class="contact-header">
+        <span class="section-label">KONTAKT I DOJAZD</span>
+        <div class="ornament">◆</div>
+        <h2 class="section-title" style="text-align: center;">Znajdź nas</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-details">
+          <div class="contact-row">
+            <p class="contact-label">ADRES</p>
+            <p class="contact-address">ul. Stefana Żeromskiego 14,<br>95-050 Konstantynów Łódzki</p>
+          </div>
+          
+          <div class="contact-row">
+            <p class="contact-label">TELEFON</p>
+            <a href="tel:664751870" class="contact-phone-num">664 751 870</a>
+          </div>
+
+          <div class="contact-row">
+            <p class="contact-label">FACEBOOK</p>
+            <a href="https://www.facebook.com/profile.php?id=100057320025992" target="_blank" rel="noopener noreferrer" class="contact-fb-link">
+              <i class="fab fa-facebook-f" style="margin-right: 8px;"></i> Oberża Dawno, Dawno Temu →
+            </a>
+          </div>
+
+          <p class="contact-booking-notice">Rezerwacje telefoniczne oraz przez Facebooka.</p>
+        </div>
+
+        <div class="contact-map">
+          <div class="contact-map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2470.169961695718!2d19.32880871265409!3d51.74821559296461!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471a4af12a441741%3A0x4b3d0468832d5e55!2sStefana%20%C5%BBeromskiego%2014%2C%2095-050%20Konstantyn%C3%B3w%20%C5%81%C3%B3dzki!5e0!3m2!1spl!2spl!4v1782114917539!5m2!1spl!2spl" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <span class="footer-brand-l">OBERŻA</span>
+        <span class="footer-diamond">◆</span>
+        <span class="footer-brand-r">Dawno, Dawno Temu</span>
+      </div>
+      <hr class="footer-line">
+      <p class="footer-bottom-text">ul. Żeromskiego 14, Konstantynów Łódzki · 664 751 870 · © 2026</p>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      
+      // Navbar scroll background change
+      const navbar = document.querySelector(".navbar");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          navbar.style.boxShadow = "0 8px 30px rgba(0, 0, 0, 0.3)";
+          navbar.style.background = "rgba(28, 21, 9, 0.98)";
+        } else {
+          navbar.style.boxShadow = "none";
+          navbar.style.background = "rgba(28, 21, 9, 0.96)";
+        }
+      });
+
+      // Mobile Menu Trigger
+      const navToggle = document.getElementById("navToggle");
+      const navOverlay = document.getElementById("navOverlay");
+      const overlayClose = document.getElementById("overlayClose");
+      const overlayLinks = document.querySelectorAll(".overlay-links a");
+
+      function openOverlay() {
+        navOverlay.classList.add("active");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeOverlay() {
+        navOverlay.classList.remove("active");
+        document.body.style.overflow = "";
+      }
+
+      navToggle.addEventListener("click", openOverlay);
+      overlayClose.addEventListener("click", closeOverlay);
+      overlayLinks.forEach(link => {
+        link.addEventListener("click", closeOverlay);
+      });
+
+      // Stagger elements Transition setups
+      const menuItems = document.querySelectorAll(".menu-item, .menu-category-block");
+      menuItems.forEach((item, index) => {
+        item.classList.add("scroll-reveal");
+        item.style.transitionDelay = `${(index % 6) * 40}ms`;
+      });
+
+      const galleryItems = document.querySelectorAll(".gallery-item");
+      galleryItems.forEach((item, index) => {
+        item.classList.add("scroll-reveal");
+        item.style.transitionDelay = `${(index % 8) * 60}ms`;
+      });
+
+      const sections = document.querySelectorAll("section, .about-grid > *, .gessler-content > *, .hours-container, .contact-grid > *");
+      sections.forEach(sec => {
+        sec.classList.add("scroll-reveal");
+      });
+
+      // IntersectionObserver for reveal content
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.05,
+        rootMargin: "0px 0px -50px 0px"
+      });
+
+      document.querySelectorAll(".scroll-reveal").forEach(el => {
+        revealObserver.observe(el);
+      });
+
+      // Active day hours highlight
+      const currentDay = new Date().getDay(); // 0 is Sunday, 1 is Monday, etc.
+      const todayRow = document.querySelector(`.hours-row[data-day="${currentDay}"]`);
+      if (todayRow) {
+        todayRow.classList.add("hours-active");
+      }
+
+      // LIGHTBOX logic
+      const galleryImgs = [
+        "https://i.ibb.co/jvxGxV4n",
+        "https://i.ibb.co/qMpM17Gk",
+        "https://i.ibb.co/xth7LdQ8",
+        "https://i.ibb.co/8nPZgPn5",
+        "https://i.ibb.co/ZzcMw5s2",
+        "https://i.ibb.co/C5QNsYVq",
+        "https://i.ibb.co/DD3xp9gv",
+        "https://i.ibb.co/zTMPrR7j"
+      ];
+      
+      let activeIndex = 0;
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxClose = document.getElementById("lightboxClose");
+      const lightboxPrev = document.getElementById("lightboxPrev");
+      const lightboxNext = document.getElementById("lightboxNext");
+
+      // Custom arrow contents setting
+      lightboxPrev.textContent = "❮";
+      lightboxNext.textContent = "❯";
+
+      function openLightbox(index) {
+        activeIndex = index;
+        lightboxImg.src = galleryImgs[activeIndex];
+        lightbox.style.display = "flex";
+        setTimeout(() => {
+          lightbox.classList.add("active");
+        }, 10);
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("active");
+        setTimeout(() => {
+          lightbox.style.display = "none";
+        }, 300);
+        document.body.style.overflow = "";
+      }
+
+      function showPrev(e) {
+        if (e) e.stopPropagation();
+        activeIndex = (activeIndex - 1 + galleryImgs.length) % galleryImgs.length;
+        lightboxImg.src = galleryImgs[activeIndex];
+      }
+
+      function showNext(e) {
+        if (e) e.stopPropagation();
+        activeIndex = (activeIndex + 1) % galleryImgs.length;
+        lightboxImg.src = galleryImgs[activeIndex];
+      }
+
+      // Hook up clicks on gallery list item
+      galleryItems.forEach((item, index) => {
+        item.addEventListener("click", () => {
+          openLightbox(index);
+        });
+      });
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightboxPrev.addEventListener("click", showPrev);
+      lightboxNext.addEventListener("click", showNext);
+
+      // Dismiss if clicking outside image
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox || e.target.id === "lightboxClose") {
+          closeLightbox();
+        }
+      });
+
+      // Keystroke listeners
+      document.addEventListener("keydown", (e) => {
+        if (!lightbox.classList.contains("active")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") showPrev();
+        if (e.key === "ArrowRight") showNext();
+      });
+    });
+  </script>
+</body>
+</html>
